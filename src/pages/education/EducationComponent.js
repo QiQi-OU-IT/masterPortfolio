@@ -21,19 +21,23 @@ class Education extends Component {
           <Fade bottom duration={2000} distance="40px">
             <div className="heading-div">
               <div className="heading-img-div">
-                {/* <img
-									src={require("../../assets/images/education.svg")}
-									alt=""
-								/> */}
+                <img
+                  src={require("../../assets/images/logoH2BH.png")}
+                  alt=""
+                  style={{ width: "600px", height: "auto" }}
+                />
                 <EducationImg theme={theme} />
               </div>
               <div className="heading-text-div">
                 <h1 className="heading-text" style={{ color: theme.text }}>
-                  Education
+                  Thành Tựu Nhà H
                 </h1>
-                <h3 className="heading-sub-text" style={{ color: theme.text }}>
-                  Basic Qualification and Certifcations
-                </h3>
+                <h5 className="heading-sub-text" style={{ color: theme.text }}>
+                  CLB Hỗ Trợ Người Học Nước Ngoài Học Tập Tại
+                </h5>
+                <h5 className="heading-sub-text" style={{ color: theme.text }}>
+                  Trường Đại Học Mở Thành Phố Hồ Chí Minh
+                </h5>
                 <CompetitiveSites logos={competitiveSites.competitiveSites} />
               </div>
             </div>

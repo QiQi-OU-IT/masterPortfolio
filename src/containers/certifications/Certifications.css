@@ -11,6 +11,51 @@
   flex-wrap: wrap;
 }
 
+/* Header giữ nguyên class cũ */
+.certs-header-div {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.certs-header {
+  font-weight: 700;
+}
+
+/* Gallery grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.gallery-item {
+  background: rgba(0, 0, 0, 0); /* trong suốt để hợp theme */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto; /* ảnh co chiều cao theo tỉ lệ */
+  max-height: none; /* bỏ giới hạn */
+  object-fit: contain; /* đảm bảo không crop, thêm khoảng trống nếu cần */
+  display: block;
+}
+
+.gallery-item figcaption {
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
 @media (max-width: 1380px) {
   .certs-header {
     font-size: 35px;

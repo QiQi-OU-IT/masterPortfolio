@@ -86,3 +86,50 @@
     text-align: center;
   }
 }
+/* -------- Gallery (phần dưới) -------- */
+
+.experience-gallery {
+  padding: 40px 5% 60px; /* căn lề giống .basic-experience */
+}
+
+/* GRID: cho ảnh to hơn một chút */
+.experience-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* luôn 3 cột */
+  gap: 24px;
+}
+
+/* ITEM: bỏ aspect-ratio để theo ảnh gốc */
+.experience-gallery-item {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  background: #f6f7f9;
+}
+
+/* IMG: theo tỉ lệ gốc, không cắt */
+.experience-gallery-item img {
+  width: 100%;
+  height: auto; /* quan trọng: không ép chiều cao */
+  display: block;
+}
+
+.experience-gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.experience-gallery-item:hover img {
+  transform: scale(1.03);
+  filter: saturate(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .experience-gallery {
+    padding: 20px;
+  }
+  .experience-gallery-grid {
+    gap: 12px;
+  }
+}
